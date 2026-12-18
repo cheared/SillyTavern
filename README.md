@@ -7,13 +7,15 @@
 <h1 align="center">SillyTavern Launcher - (STL)</h1>
 
 <p align="center">
-    English | <a href="README-zh-cn.md">中文</a> | <a href="README-zh-tw.md">繁體中文</a> | <a href="README-ja-jp.md">日本語</a> | <a href="README-ko-kr.md">한국어</a> | <a href="README-nl-nl.md">Nederlands</a> | <a href="README-fr-fr.md">Français</a> | <a href="README-vi-vn.md">Tiếng Việt</a> | <a href="README-pt-pt.md">Português</a> | <a href="README-es-es.md">Español</a>
+    English | <a href="README-zh-cn.md">中文</a> | <a href="README-zh-tw.md">繁體中文</a>
   
-[![GitHub Stars](https://img.shields.io/github/stars/SillyTavern/SillyTavern-Launcher.svg)](https://github.com/SillyTavern/SillyTavern-Launcher/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/SillyTavern/SillyTavern-Launcher.svg)](https://github.com/SillyTavern/SillyTavern-Launcher/network)
-[![GitHub Issues](https://img.shields.io/github/issues/SillyTavern/SillyTavern-Launcher.svg)](https://github.com/SillyTavern/SillyTavern-Launcher/issues)
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/SillyTavern/SillyTavern-Launcher.svg)](https://github.com/SillyTavern/SillyTavern-Launcher/pulls)
+[![GitHub Stars](https://img.shields.io/github/stars/cheared/SillyTavern.svg)](https://github.com/cheared/SillyTavern/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/cheared/SillyTavern.svg)](https://github.com/cheared/SillyTavern/network)
+[![GitHub Issues](https://img.shields.io/github/issues/cheared/SillyTavern.svg)](https://github.com/cheared/SillyTavern/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/cheared/SillyTavern.svg)](https://github.com/cheared/SillyTavern/pulls)
 </div>
+
+> **Note:** This is a personal maintenance repository of SillyTavern Launcher (STL).
 
 # 🔧 Installation
 ## 🪟 Windows
@@ -23,14 +25,14 @@ cmd /c winget install -e --id Git.Git
 ```
 2. On your keyboard: press **`WINDOWS + E`** to open File Explorer, then navigate to the folder where you want to install the launcher. Once in the desired folder, type `cmd` into the address bar and press enter. Then, run the following command:
 ```shell
-git clone https://github.com/SillyTavern/SillyTavern-Launcher.git && cd SillyTavern-Launcher && start installer.bat
+git clone https://github.com/cheared/SillyTavern.git && cd SillyTavern && start installer.bat
 ```
 
 ## 🐧 Linux
 1. Open your favorite terminal and install git
 2. Git clone the Sillytavern-Launcher with: 
 ```shell
-git clone https://github.com/SillyTavern/SillyTavern-Launcher.git && cd SillyTavern-Launcher
+git clone https://github.com/cheared/SillyTavern.git && cd SillyTavern
 ```
 3. Start the installer.sh with: 
 ```shell
@@ -52,7 +54,7 @@ brew install git
 ```
 3. Git clone the Sillytavern-Launcher with: 
 ```shell
-git clone https://github.com/SillyTavern/SillyTavern-Launcher.git && cd SillyTavern-Launcher
+git clone https://github.com/cheared/SillyTavern.git && cd SillyTavern
 ```
 4. Start the installer.sh with: 
 ```shell

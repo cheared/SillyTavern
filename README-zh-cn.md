@@ -7,13 +7,15 @@
 <h1 align="center">SillyTavern Launcher - (STL)</h1>
 
 <p align="center">
-    <a href="README.md">English</a> | 中文 | <a href="README-zh-tw.md">繁體中文</a> | <a href="README-ja-jp.md">日本語</a> | <a href="README-ko-kr.md">한국어</a> | <a href="README-nl-nl.md">Nederlands</a> | <a href="README-fr-fr.md">Français</a> | <a href="README-vi-vn.md">Tiếng Việt</a> | <a href="README-pt-pt.md">Português</a> | <a href="README-es-es.md">Español</a>
+    <a href="README.md">English</a> | 中文 | <a href="README-zh-tw.md">繁體中文</a>
   
-[![GitHub Stars](https://img.shields.io/github/stars/SillyTavern/SillyTavern-Launcher.svg)](https://github.com/SillyTavern/SillyTavern-Launcher/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/SillyTavern/SillyTavern-Launcher.svg)](https://github.com/SillyTavern/SillyTavern-Launcher/network)
-[![GitHub Issues](https://img.shields.io/github/issues/SillyTavern/SillyTavern-Launcher.svg)](https://github.com/SillyTavern/SillyTavern-Launcher/issues)
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/SillyTavern/SillyTavern-Launcher.svg)](https://github.com/SillyTavern/SillyTavern-Launcher/pulls)
+[![GitHub Stars](https://img.shields.io/github/stars/cheared/SillyTavern.svg)](https://github.com/cheared/SillyTavern/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/cheared/SillyTavern.svg)](https://github.com/cheared/SillyTavern/network)
+[![GitHub Issues](https://img.shields.io/github/issues/cheared/SillyTavern.svg)](https://github.com/cheared/SillyTavern/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/cheared/SillyTavern.svg)](https://github.com/cheared/SillyTavern/pulls)
 </div>
+
+> **注：** 本仓库为 SillyTavern Launcher 的个人维护版本。
 
 🔧 # 安装
 ## 🖥️ window
@@ -24,16 +26,14 @@ cmd /c winget install -e --id Git.Git
 ```
 2. 在键盘上：按“WINDOWS + E”** 打开文件资源管理器，然后导航到要安装启动器的文件夹。进入所需文件夹后，在地址栏中键入“cmd”，然后按回车键。然后，运行以下命令：
 ```shell
-git clone https://github.com/SillyTavern/SillyTavern-Launcher.git && cd SillyTavern-Launcher && start installer.bat
+git clone https://github.com/cheared/SillyTavern.git && cd SillyTavern && start installer.bat
 ```
-
-推销下我自己的分支，建设中[纯中文界面汉化版](https://github.com/vircus/SillyTavern-Launcher-zh/)
 
 ## 🐧 Linux
 1. 打开你喜欢的终端并安装 git
 2. Git 克隆 Sillytavern-Launcher：
 ```shell
-git clone https://github.com/SillyTavern/SillyTavern-Launcher.git && cd SillyTavern-Launcher
+git clone https://github.com/cheared/SillyTavern.git && cd SillyTavern
 ```
 3. 以以下方式开始 installer.sh：
 ```shell
@@ -56,7 +56,7 @@ brew install git
 ```
 3. Git 克隆 Sillytavern-Launcher：
 ```shell
-git clone https://github.com/SillyTavern/SillyTavern-Launcher.git && cd SillyTavern-Launcher
+git clone https://github.com/cheared/SillyTavern.git && cd SillyTavern
 ```
 4. 以以下方式开始 installer.sh：
 ```shell
@@ -104,8 +104,10 @@ chmod +x launcher.sh && ./launcher.sh
 |:---------------------------------------- |:------------------------------------------------------------------------------------------------------- |
 
 # Screenshots
-<img width="400" alt="image" src="https://github.com/SillyTavern/SillyTavern-Launcher/assets/61471128/96775287-df23-4976-980f-a0ce4dead9a5">
-<img width="400" alt="image" src="https://github.com/SillyTavern/SillyTavern-Launcher/assets/61471128/b080c199-4b26-4246-931e-92cc0c4b47eb">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/ac9edfe4-b5a7-4d7f-a21c-acd702b3d2fe">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/8830d523-87e1-4e0a-8fb0-75d8a48d763f">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/e1db688d-7cb0-4fbc-825c-3560ca4b901d">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/180b9fbb-e4b4-4992-bb0c-72386f30a513">
 
 <div align="right">
 
